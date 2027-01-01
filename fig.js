@@ -40,5 +40,8 @@ const bar=(x,y,len,r=9,n=2,col=W)=>{ln([[x-len/2,y],[x+len/2,y]],col,2.4);for(co
 const plate=(x,y,r,col=K,ed=W)=>{ci(x,y,r,col,ed,2);ci(x,y,r*.72,null,ed===W?wa(.35):ed,1.2);ci(x,y,r*.22,ed)};
 const ax=(x,y,w,h,xl,yl,xd)=>{ln([[x,y-h],[x,y],[x+w,y]],wa(.45),1.5);if(xl)tx(xl,x+w,y+(xd||16),{a:'right',s:13,c:wa(.75)});if(yl)tx(yl,x-2,y-h-13,{a:'left',s:13,c:wa(.75)})};
 const fn=(f,x0,x1,p=1,col=W,lw=3,n=70)=>{const a=[];for(let i=0;i<=n*p;i++){const x=lp(x0,x1,i/n);a.push([x,f(x)])}if(p>0&&p<1){const x=lp(x0,x1,p);a.push([x,f(x)])}if(a.length>1)ln(a,col,lw);return a};
-const F=(id,d,th,en,draw,o={})=>FIG[id]={d,cap:{th,en},draw,still:o.still??.86,flow:!!o.flow};
-const M=(id,th,en,at,draw)=>MAP[id]={d:8,cap:{th,en},at,draw,still:.4,flow:true};
+// still: where in its run a picture is complete. It plays up to there once and stays. Looping drawings with an early complete point run once round first.
+const F=(id,d,th,en,draw,o={})=>{const q=o.still??.86;FIG[id]={d,cap:{th,en},draw,end:(o.flow&&q<.5?1+q:q)*d}};
+const M=(id,th,en,at,draw)=>MAP[id]={d:8,cap:{th,en},at,draw,end:id==='protein'?8:11.2};
+// The finished picture of an animation that shows its parts one after another: all of them side by side.
+const Z=(id,draw)=>Object.assign(FIG[id],{fin:draw,end:FIG[id].d});
