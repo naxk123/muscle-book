@@ -5,7 +5,7 @@ const REFS={
 "auth": "M.J. Müller et al.",
 "src": "Obesity",
 "url": "https://doi.org/10.1002/oby.20027",
-"read": "ABS"
+"read": "FULL"
 },
 "adaptA4": {
 "title": "Metabolic adaptation to weight loss: implications for the athlete",
@@ -85,7 +85,7 @@ const REFS={
 "auth": "David G. Behm et al.",
 "src": "Applied Physiology Nutrition and Metabolism",
 "url": "https://doi.org/10.1139/apnm-2015-0235",
-"read": "ABS"
+"read": "FULL"
 },
 "bmi": {
 "title": "Body-mass index and all-cause mortality: individual-participant-data meta-analysis of 239 prospective studies in four continents",
@@ -125,7 +125,7 @@ const REFS={
 "auth": "Daniel W Belsky et al.",
 "src": "The Journals of Gerontology Series A",
 "url": "https://doi.org/10.1093/gerona/glx096",
-"read": "ABS"
+"read": "FULL"
 },
 "calf": {
 "title": "Greater Gastrocnemius Muscle Hypertrophy After Partial Range of Motion Training Performed at Long Muscle Lengths",
@@ -173,7 +173,7 @@ const REFS={
 "auth": "Felipe Damas et al.",
 "src": "The Journal of Physiology",
 "url": "https://doi.org/10.1113/jp272472",
-"read": "ABS"
+"read": "FULL"
 },
 "delvecchio": {
 "title": "The increase in muscle force after 4 weeks of strength training is mediated by adaptations in motor unit recruitment and rate coding",
@@ -181,7 +181,7 @@ const REFS={
 "auth": "Alessandro Del Vecchio et al.",
 "src": "The Journal of Physiology",
 "url": "https://doi.org/10.1113/jp277250",
-"read": "ABS"
+"read": "FULL"
 },
 "devries": {
 "title": "'Changes in Kidney Function Do Not Differ between Healthy Adults Consuming Higher- Compared with Lower- or Normal-Protein Diets: A Systematic Review and Meta-Analysis",
@@ -197,7 +197,7 @@ const REFS={
 "auth": "Christopher D. Gardner et al.",
 "src": "JAMA",
 "url": "https://doi.org/10.1001/jama.2018.0245",
-"read": "ABS"
+"read": "FULL"
 },
 "dingsteps": {
 "title": "Daily steps and health outcomes in adults: a systematic review and dose-response meta-analysis",
@@ -205,7 +205,7 @@ const REFS={
 "auth": "Ding Ding et al.",
 "src": "The Lancet Public Health",
 "url": "https://doi.org/10.1016/s2468-2667(25)00164-1",
-"read": "ABS"
+"read": "FULL"
 },
 "dupuy": {
 "title": "An Evidence-Based Approach for Choosing Post-exercise Recovery Techniques to Reduce Markers of Muscle Damage, Soreness, Fatigue, and Inflammation: A Systematic Review With Meta-Analysis",
@@ -221,7 +221,7 @@ const REFS={
 "auth": "Jonathan M. Peake et al.",
 "src": "Journal of Applied Physiology",
 "url": "https://doi.org/10.1152/japplphysiol.00971.2016",
-"read": "ABS"
+"read": "FULL"
 },
 "ekelund2": {
 "title": "Dose-response associations between accelerometry measured physical activity and sedentary time and all cause mortality: systematic review and harmonised meta-analysis",
@@ -293,7 +293,7 @@ const REFS={
 "auth": "Nadia Mansoor et al.",
 "src": "British Journal Of Nutrition",
 "url": "https://doi.org/10.1017/s0007114515004699",
-"read": "ABS"
+"read": "FULL"
 },
 "frontera": {
 "title": "Skeletal Muscle: A Brief Review of Structure and Function",
@@ -349,7 +349,7 @@ const REFS={
 "auth": "Jozo Grgic et al.",
 "src": "British Journal of Sports Medicine",
 "url": "https://doi.org/10.1136/bjsports-2018-100278",
-"read": "ABS"
+"read": "FULL"
 },
 "grgicfail": {
 "title": "Effects of resistance training performed to repetition failure or non-failure on muscular strength and hypertrophy: A systematic review and meta-analysis",
@@ -445,7 +445,7 @@ const REFS={
 "auth": "Claude Bouchard et al.",
 "src": "Journal of Applied Physiology",
 "url": "https://doi.org/10.1152/jappl.1999.87.3.1003",
-"read": "ABS"
+"read": "FULL"
 },
 "holt": {
 "title": "Social Relationships and Mortality Risk: A Meta-analytic Review",
@@ -493,7 +493,7 @@ const REFS={
 "auth": "Nassib Bezerra Bueno et al.",
 "src": "British Journal Of Nutrition",
 "url": "https://doi.org/10.1017/s0007114513000548",
-"read": "ABS"
+"read": "FULL"
 },
 "kodama": {
 "title": "Cardiorespiratory Fitness as a Quantitative Predictor of All-Cause Mortality and Cardiovascular Events in Healthy Men and Women",
@@ -557,7 +557,7 @@ const REFS={
 "auth": "Steven L Watson et al.",
 "src": "Journal of Bone and Mineral Research",
 "url": "https://doi.org/10.1002/jbmr.3284",
-"read": "ABS"
+"read": "FULL"
 },
 "limplant": {
 "title": "Animal Protein versus Plant Protein in Supporting Lean Mass and Muscle Strength: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
@@ -573,7 +573,7 @@ const REFS={
 "auth": "Julianne Holt-Lunstad et al.",
 "src": "Perspectives on Psychological Science",
 "url": "https://doi.org/10.1177/1745691614568352",
-"read": "ABS"
+"read": "FULL"
 },
 "lonA5": {
 "title": "Association of loneliness with all-cause mortality: A meta-analysis",
@@ -677,7 +677,7 @@ const REFS={
 "auth": "Chaise Murphy et al.",
 "src": "Scandinavian Journal of Medicine and Science in Sports",
 "url": "https://doi.org/10.1111/sms.14075",
-"read": "ABS"
+"read": "FULL"
 },
 "neal": {
 "title": "Effect of Salt Substitution on Cardiovascular Events and Death",
@@ -685,7 +685,7 @@ const REFS={
 "auth": "Bruce Neal et al.",
 "src": "New England Journal of Medicine",
 "url": "https://doi.org/10.1056/nejmoa2105675",
-"read": "ABS"
+"read": "FULL"
 },
 "nedelt": {
 "title": "Insufficient Sleep Undermines Dietary Efforts to Reduce Adiposity",
@@ -749,7 +749,7 @@ const REFS={
 "auth": "Jiaqi Huang et al.",
 "src": "JAMA Internal Medicine",
 "url": "https://doi.org/10.1001/jamainternmed.2020.2790",
-"read": "ABS"
+"read": "FULL"
 },
 "protkid": {
 "title": "The Effects of High-Protein Diets on Kidney Health and Longevity",
@@ -757,7 +757,7 @@ const REFS={
 "auth": "Gang-Jee Ko et al.",
 "src": "Journal of the American Society of Nephrology",
 "url": "https://doi.org/10.1681/asn.2020010028",
-"read": "ABS"
+"read": "FULL"
 },
 "pwoA6": {
 "title": "Cardiorespiratory and metabolic characteristics of detraining in humans",
@@ -821,7 +821,7 @@ const REFS={
 "auth": "Llion A. Roberts et al.",
 "src": "The Journal of Physiology",
 "url": "https://doi.org/10.1113/jp270570",
-"read": "ABS"
+"read": "FULL"
 },
 "robertsmech": {
 "title": "Mechanisms of mechanical overload-induced skeletal muscle hypertrophy: current understanding and future directions",
@@ -829,7 +829,7 @@ const REFS={
 "auth": "Michael D. Roberts et al.",
 "src": "Physiological Reviews",
 "url": "https://doi.org/10.1152/physrev.00039.2022",
-"read": "ABS"
+"read": "FULL"
 },
 "robinsonfail": {
 "title": "Exploring the Dose–Response Relationship Between Estimated Resistance Training Proximity to Failure, Strength Gain, and Muscle Hypertrophy: A Series of Meta-Regressions",
@@ -837,7 +837,7 @@ const REFS={
 "auth": "Zac P. Robinson et al.",
 "src": "Sports Medicine",
 "url": "https://doi.org/10.1007/s40279-024-02069-2",
-"read": "ABS"
+"read": "FULL"
 },
 "rom": {
 "title": "Effects of range of motion on muscle development during resistance training interventions: A systematic review",
@@ -853,7 +853,7 @@ const REFS={
 "auth": "Milo Wolf et al.",
 "src": "International Journal of Strength and Conditioning",
 "url": "https://doi.org/10.47206/ijsc.v3i1.182",
-"read": "ABS"
+"read": "FULL"
 },
 "romstr": {
 "title": "Effects of range of motion on resistance training adaptations: A systematic review and meta‐analysis",
@@ -861,7 +861,7 @@ const REFS={
 "auth": "Jesús G. Pallarés et al.",
 "src": "Scandinavian Journal of Medicine and Science in Sports",
 "url": "https://doi.org/10.1111/sms.14006",
-"read": "ABS"
+"read": "FULL"
 },
 "sacks": {
 "title": "Comparison of Weight-Loss Diets with Different Compositions of Fat, Protein, and Carbohydrates",
@@ -885,7 +885,7 @@ const REFS={
 "auth": "Stefano Schiaffino et al.",
 "src": "Physiological Reviews",
 "url": "https://doi.org/10.1152/physrev.00031.2010",
-"read": "ABS"
+"read": "FULL"
 },
 "schoenarag": {
 "title": "How much protein can the body use in a single meal for muscle-building? Implications for daily protein distribution",
@@ -1053,7 +1053,7 @@ const REFS={
 "auth": "Asmaa S Abdelhamid et al.",
 "src": "Cochrane Database of Systematic Reviews",
 "url": "https://doi.org/10.1002/14651858.cd003177.pub3",
-"read": "ABS"
+"read": "FULL"
 },
 "vitdm": {
 "title": "Vitamin D Supplements and Prevention of Cancer and Cardiovascular Disease",
@@ -1077,7 +1077,7 @@ const REFS={
 "auth": "Henning Wackerhage et al.",
 "src": "Journal of Applied Physiology",
 "url": "https://doi.org/10.1152/japplphysiol.00685.2018",
-"read": "ABS"
+"read": "FULL"
 },
 "westhorm": {
 "title": "Associations of exercise-induced hormone profiles and gains in strength and hypertrophy in a large cohort after weight training",
