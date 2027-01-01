@@ -101,7 +101,7 @@ const REFS={
 "auth": "M R Law et al.",
 "src": "BMJ",
 "url": "https://doi.org/10.1136/bmj.b1665",
-"read": "ABS"
+"read": "FULL"
 },
 "bpA5": {
 "title": "Pharmacological blood pressure lowering for primary and secondary prevention of cardiovascular disease across different levels of blood pressure: an individual participant-level data meta-analysis",
@@ -277,7 +277,7 @@ const REFS={
 "auth": "D. E. Threapleton et al.",
 "src": "BMJ",
 "url": "https://doi.org/10.1136/bmj.f6879",
-"read": "ABS"
+"read": "FULL"
 },
 "fibA4": {
 "title": "Dietary Fiber Intake and Mortality in the NIH-AARP Diet and Health Study",
