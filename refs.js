@@ -117,7 +117,7 @@ const REFS={
 "auth": "Jamie J Edwards et al.",
 "src": "British Journal of Sports Medicine",
 "url": "https://doi.org/10.1136/bjsports-2022-106503",
-"read": "ABS"
+"read": "FULL"
 },
 "calerie": {
 "title": "Change in the Rate of Biological Aging in Response to Caloric Restriction: CALERIE Biobank Analysis",
@@ -485,7 +485,7 @@ const REFS={
 "auth": "Prabhat Jha et al.",
 "src": "New England Journal of Medicine",
 "url": "https://doi.org/10.1056/nejmsa1211128",
-"read": "ABS"
+"read": "FULL"
 },
 "ketoA2": {
 "title": "Very-low-carbohydrate ketogenic diet v. low-fat diet for long-term weight loss: a meta-analysis of randomised controlled trials",
@@ -501,7 +501,7 @@ const REFS={
 "auth": "Satoru Kodama",
 "src": "JAMA",
 "url": "https://doi.org/10.1001/jama.2009.681",
-"read": "ABS"
+"read": "FULL"
 },
 "kreider": {
 "title": "International Society of Sports Nutrition position stand: safety and efficacy of creatine supplementation in exercise, sport, and medicine",
@@ -741,7 +741,7 @@ const REFS={
 "auth": "Ramón Estruch et al.",
 "src": "New England Journal of Medicine",
 "url": "https://doi.org/10.1056/nejmoa1800389",
-"read": "ABS"
+"read": "FULL"
 },
 "proteinmort": {
 "title": "Association Between Plant and Animal Protein Intake and Overall and Cause-Specific Mortality",
