@@ -13,7 +13,7 @@ const REFS={
 "auth": "Eric T Trexler et al.",
 "src": "Journal of the International Society of Sports Nutrition",
 "url": "https://doi.org/10.1186/1550-2783-11-7",
-"read": "FT"
+"read": "FULL"
 },
 "afonso": {
 "title": "Strength Training versus Stretching for Improving Range of Motion: A Systematic Review and Meta-Analysis",
@@ -21,7 +21,7 @@ const REFS={
 "auth": "José Afonso et al.",
 "src": "Healthcare",
 "url": "https://doi.org/10.3390/healthcare9040427",
-"read": "FT"
+"read": "FULL"
 },
 "alcms": {
 "title": "Alcohol Ingestion Impairs Maximal Post-Exercise Rates of Myofibrillar Protein Synthesis following a Single Bout of Concurrent Training",
@@ -29,7 +29,7 @@ const REFS={
 "auth": "Evelyn B. Parr et al.",
 "src": "PLoS ONE",
 "url": "https://doi.org/10.1371/journal.pone.0088384",
-"read": "FT"
+"read": "FULL"
 },
 "arem": {
 "title": "Leisure Time Physical Activity and Mortality",
@@ -37,7 +37,7 @@ const REFS={
 "auth": "Hannah Arem et al.",
 "src": "JAMA Internal Medicine",
 "url": "https://doi.org/10.1001/jamainternmed.2015.0533",
-"read": "FT"
+"read": "FULL"
 },
 "aune": {
 "title": "Fruit and vegetable intake and the risk of cardiovascular disease, total cancer and all-cause mortality—a systematic review and dose-response meta-analysis of prospective studies",
@@ -45,7 +45,7 @@ const REFS={
 "auth": "Dagfinn Aune et al.",
 "src": "International Journal of Epidemiology",
 "url": "https://doi.org/10.1093/ije/dyw319",
-"read": "FT"
+"read": "FULL"
 },
 "bacon": {
 "title": "VO2max Trainability and High Intensity Interval Training in Humans: A Meta-Analysis",
@@ -53,7 +53,7 @@ const REFS={
 "auth": "Andrew P. Bacon et al.",
 "src": "PLoS ONE",
 "url": "https://doi.org/10.1371/journal.pone.0073182",
-"read": "FT"
+"read": "FULL"
 },
 "balshaw": {
 "title": "Greater Neural Adaptations following High- vs. Low-Load Resistance Training",
@@ -61,7 +61,7 @@ const REFS={
 "auth": "Nathaniel D. M. Jenkins et al.",
 "src": "Frontiers in Physiology",
 "url": "https://doi.org/10.3389/fphys.2017.00331",
-"read": "FT"
+"read": "FULL"
 },
 "barakat": {
 "title": "Body Recomposition: Can Trained Individuals Build Muscle and Lose Fat at the Same Time?",
@@ -77,7 +77,7 @@ const REFS={
 "auth": "Eneko Baz-Valle et al.",
 "src": "Journal of Human Kinetics",
 "url": "https://doi.org/10.2478/hukin-2022-0017",
-"read": "FT"
+"read": "FULL"
 },
 "behm": {
 "title": "Acute effects of muscle stretching on physical performance, range of motion, and injury incidence in healthy active individuals: a systematic review",
@@ -93,7 +93,7 @@ const REFS={
 "auth": "Emanuele Di Angelantonio et al.",
 "src": "The Lancet",
 "url": "https://doi.org/10.1016/s0140-6736(16)30175-1",
-"read": "FT"
+"read": "FULL"
 },
 "bpA2": {
 "title": "Use of blood pressure lowering drugs in the prevention of cardiovascular disease: meta-analysis of 147 randomised trials in the context of expectations from prospective epidemiological studies",
@@ -109,7 +109,7 @@ const REFS={
 "auth": "Kazem Rahimi et al.",
 "src": "The Lancet",
 "url": "https://doi.org/10.1016/s0140-6736(21)00590-0",
-"read": "FT"
+"read": "FULL"
 },
 "bpexA2": {
 "title": "Exercise training and resting blood pressure: a large-scale pairwise and network meta-analysis of randomised controlled trials",
@@ -141,7 +141,7 @@ const REFS={
 "auth": "Jonathan Craven et al.",
 "src": "Sports Medicine",
 "url": "https://doi.org/10.1007/s40279-022-01706-y",
-"read": "FT"
+"read": "FULL"
 },
 "creatmus": {
 "title": "The Effects of Creatine Supplementation Combined with Resistance Training on Regional Measures of Muscle Hypertrophy: A Systematic Review with Meta-Analysis",
@@ -149,7 +149,7 @@ const REFS={
 "auth": "Ryan Burke et al.",
 "src": "Nutrients",
 "url": "https://doi.org/10.3390/nu15092116",
-"read": "FT"
+"read": "FULL"
 },
 "ctt": {
 "title": "Efficacy and safety of more intensive lowering of LDL cholesterol: a meta-analysis of data from 170 000 participants in 26 randomised trials",
@@ -157,7 +157,7 @@ const REFS={
 "auth": "Cholesterol Treatment Trialists' (CTT) Collaboration",
 "src": "The Lancet",
 "url": "https://doi.org/10.1016/s0140-6736(10)61350-5",
-"read": "FT"
+"read": "FULL"
 },
 "currier": {
 "title": "Resistance training prescription for muscle strength and hypertrophy in healthy adults: a systematic review and Bayesian network meta-analysis",
@@ -165,7 +165,7 @@ const REFS={
 "auth": "Brad S Currier et al.",
 "src": "British Journal of Sports Medicine",
 "url": "https://doi.org/10.1136/bjsports-2023-106807",
-"read": "FT"
+"read": "FULL"
 },
 "damas": {
 "title": "Resistance training‐induced changes in integrated myofibrillar protein synthesis are related to hypertrophy only after attenuation of muscle damage",
@@ -189,7 +189,7 @@ const REFS={
 "auth": "Michaela C Devries et al.",
 "src": "Journal of Nutrition",
 "url": "https://doi.org/10.1093/jn/nxy197",
-"read": "FT"
+"read": "FULL"
 },
 "dietfits": {
 "title": "Effect of Low-Fat vs Low-Carbohydrate Diet on 12-Month Weight Loss in Overweight Adults and the Association With Genotype Pattern or Insulin Secretion",
@@ -213,7 +213,7 @@ const REFS={
 "auth": "Olivier Dupuy et al.",
 "src": "Frontiers in Physiology",
 "url": "https://doi.org/10.3389/fphys.2018.00403",
-"read": "FT"
+"read": "FULL"
 },
 "eimd": {
 "title": "Muscle damage and inflammation during recovery from exercise",
@@ -229,7 +229,7 @@ const REFS={
 "auth": "Ulf Ekelund et al.",
 "src": "BMJ",
 "url": "https://doi.org/10.1136/bmj.l4570",
-"read": "FT"
+"read": "FULL"
 },
 "enA0": {
 "title": "Skeletal muscle energy metabolism during exercise",
@@ -245,7 +245,7 @@ const REFS={
 "auth": "Alfonso J Cruz-Jentoft et al.",
 "src": "Age and Ageing",
 "url": "https://doi.org/10.1093/ageing/afy169",
-"read": "FT"
+"read": "FULL"
 },
 "fadnes": {
 "title": "Estimating impact of food choices on life expectancy: A modeling study",
@@ -253,7 +253,7 @@ const REFS={
 "auth": "Lars T. Fadnes et al.",
 "src": "PLoS Medicine",
 "url": "https://doi.org/10.1371/journal.pmed.1003889",
-"read": "FT"
+"read": "FULL"
 },
 "fiatarone": {
 "title": "High-intensity strength training in nonagenarians. Effects on skeletal muscle",
@@ -269,7 +269,7 @@ const REFS={
 "auth": "Dagfinn Aune et al.",
 "src": "BMJ",
 "url": "https://doi.org/10.1136/bmj.i2716",
-"read": "FT"
+"read": "FULL"
 },
 "fibA1": {
 "title": "Dietary fibre intake and risk of cardiovascular disease: systematic review and meta-analysis",
@@ -285,7 +285,7 @@ const REFS={
 "auth": "Yikyung Park et al.",
 "src": "Archives of Internal Medicine",
 "url": "https://doi.org/10.1001/archinternmed.2011.18",
-"read": "FT"
+"read": "FULL"
 },
 "fibdiet": {
 "title": "Effects of low-carbohydrate diets v. low-fat diets on body weight and cardiovascular risk factors: a meta-analysis of randomised controlled trials",
@@ -309,7 +309,7 @@ const REFS={
 "auth": "Leandro Garcia et al.",
 "src": "British Journal of Sports Medicine",
 "url": "https://doi.org/10.1136/bjsports-2022-105669",
-"read": "FT"
+"read": "FULL"
 },
 "garthe": {
 "title": "Effect of Two Different Weight-Loss Rates on Body Composition and Strength and Power-Related Performance in Elite Athletes",
@@ -333,7 +333,7 @@ const REFS={
 "auth": "Angela M Wood et al.",
 "src": "The Lancet",
 "url": "https://doi.org/10.1016/s0140-6736(18)30134-x",
-"read": "FT"
+"read": "FULL"
 },
 "generation100": {
 "title": "Effect of exercise training for five years on all cause mortality in older adults—the Generation 100 study: randomised controlled trial",
@@ -341,7 +341,7 @@ const REFS={
 "auth": "Dorthe Stensvold et al.",
 "src": "BMJ",
 "url": "https://doi.org/10.1136/bmj.m3485",
-"read": "FT"
+"read": "FULL"
 },
 "grgcaf": {
 "title": "Wake up and smell the coffee: caffeine supplementation and exercise performance—an umbrella review of 21 published meta-analyses",
@@ -357,7 +357,7 @@ const REFS={
 "auth": "Jozo Grgic et al.",
 "src": "Journal of sport and health science/Journal of Sport and Health Science",
 "url": "https://doi.org/10.1016/j.jshs.2021.01.007",
-"read": "FT"
+"read": "FULL"
 },
 "gripA1": {
 "title": "Associations of grip strength with cardiovascular, respiratory, and cancer outcomes and all cause mortality: prospective cohort study of half a million UK Biobank participants",
@@ -365,7 +365,7 @@ const REFS={
 "auth": "Carlos A Celis-Morales et al.",
 "src": "BMJ",
 "url": "https://doi.org/10.1136/bmj.k1651",
-"read": "FT"
+"read": "FULL"
 },
 "gripA7": {
 "title": "Handgrip strength and health outcomes: Umbrella review of systematic reviews with meta-analyses of observational studies",
@@ -373,7 +373,7 @@ const REFS={
 "auth": "Pinar Soysal et al.",
 "src": "Journal of sport and health science/Journal of Sport and Health Science",
 "url": "https://doi.org/10.1016/j.jshs.2020.06.009",
-"read": "FT"
+"read": "FULL"
 },
 "guest": {
 "title": "International society of sports nutrition position stand: caffeine and exercise performance",
@@ -381,7 +381,7 @@ const REFS={
 "auth": "Nanci S. Guest et al.",
 "src": "Journal of the International Society of Sports Nutrition",
 "url": "https://doi.org/10.1186/s12970-020-00383-4",
-"read": "FT"
+"read": "FULL"
 },
 "habA4": {
 "title": "Effects of habit formation interventions on physical activity habit strength: meta-analysis and meta-regression",
@@ -389,7 +389,7 @@ const REFS={
 "auth": "Haoming Ma et al.",
 "src": "International Journal of Behavioral Nutrition and Physical Activity",
 "url": "https://doi.org/10.1186/s12966-023-01493-3",
-"read": "FT"
+"read": "FULL"
 },
 "hallcal": {
 "title": "Can a weight loss of one pound a week be achieved with a 3500-kcal deficit? Commentary on a commonly accepted rule",
@@ -397,7 +397,7 @@ const REFS={
 "auth": "D M Thomas et al.",
 "src": "International Journal of Obesity",
 "url": "https://doi.org/10.1038/ijo.2013.51",
-"read": "FT"
+"read": "FULL"
 },
 "hallupf": {
 "title": "Ultra-Processed Diets Cause Excess Calorie Intake and Weight Gain: An Inpatient Randomized Controlled Trial of Ad Libitum Food Intake",
@@ -405,7 +405,7 @@ const REFS={
 "auth": "Kevin D. Hall et al.",
 "src": "Cell Metabolism",
 "url": "https://doi.org/10.1016/j.cmet.2019.05.008",
-"read": "FT"
+"read": "FULL"
 },
 "haunsar": {
 "title": "A Critical Evaluation of the Biological Construct Skeletal Muscle Hypertrophy: Size Matters but So Does the Measurement",
@@ -413,7 +413,7 @@ const REFS={
 "auth": "Cody T. Haun et al.",
 "src": "Frontiers in Physiology",
 "url": "https://doi.org/10.3389/fphys.2019.00247",
-"read": "FT"
+"read": "FULL"
 },
 "helms": {
 "title": "Is an Energy Surplus Required to Maximize Skeletal Muscle Hypertrophy Associated With Resistance Training",
@@ -421,7 +421,7 @@ const REFS={
 "auth": "Gary John Slater et al.",
 "src": "Frontiers in Nutrition",
 "url": "https://doi.org/10.3389/fnut.2019.00131",
-"read": "FT"
+"read": "FULL"
 },
 "helms2": {
 "title": "Evidence-based recommendations for natural bodybuilding contest preparation: nutrition and supplementation",
@@ -429,7 +429,7 @@ const REFS={
 "auth": "Eric R Helms et al.",
 "src": "Journal of the International Society of Sports Nutrition",
 "url": "https://doi.org/10.1186/1550-2783-11-20",
-"read": "FT"
+"read": "FULL"
 },
 "henselmans": {
 "title": "The Effect of Carbohydrate Intake on Strength and Resistance Training Performance: A Systematic Review",
@@ -437,7 +437,7 @@ const REFS={
 "auth": "Menno Henselmans et al.",
 "src": "Nutrients",
 "url": "https://doi.org/10.3390/nu14040856",
-"read": "FT"
+"read": "FULL"
 },
 "heritage": {
 "title": "Familial aggregation of VO2max response to exercise training: results from the HERITAGE Family Study",
@@ -453,7 +453,7 @@ const REFS={
 "auth": "Julianne Holt-Lunstad et al.",
 "src": "PLoS Medicine",
 "url": "https://doi.org/10.1371/journal.pmed.1000316",
-"read": "FT"
+"read": "FULL"
 },
 "huxley": {
 "title": "Changes in the Cross-Striations of Muscle during Contraction and Stretch and their Structural Interpretation",
@@ -469,7 +469,7 @@ const REFS={
 "auth": "Ryan P. Nuccio et al.",
 "src": "Sports Medicine",
 "url": "https://doi.org/10.1007/s40279-017-0738-7",
-"read": "FT"
+"read": "FULL"
 },
 "hydr": {
 "title": "Hypohydration and Human Performance: Impact of Environment and Physiological Mechanisms",
@@ -477,7 +477,7 @@ const REFS={
 "auth": "Michael N. Sawka et al.",
 "src": "Sports Medicine",
 "url": "https://doi.org/10.1007/s40279-015-0395-7",
-"read": "FT"
+"read": "FULL"
 },
 "jha": {
 "title": "21st-Century Hazards of Smoking and Benefits of Cessation in the United States",
@@ -509,7 +509,7 @@ const REFS={
 "auth": "Richard B. Kreider et al.",
 "src": "Journal of the International Society of Sports Nutrition",
 "url": "https://doi.org/10.1186/s12970-017-0173-z",
-"read": "FT"
+"read": "FULL"
 },
 "lamon": {
 "title": "The effect of acute sleep deprivation on skeletal muscle protein synthesis and the hormonal environment",
@@ -517,7 +517,7 @@ const REFS={
 "auth": "Séverine Lamon et al.",
 "src": "Physiological Reports",
 "url": "https://doi.org/10.14814/phy2.14660",
-"read": "FT"
+"read": "FULL"
 },
 "langcrf": {
 "title": "Cardiorespiratory fitness is a strong and consistent predictor of morbidity and mortality among adults: an overview of meta-analyses representing over 20.9 million observations from 199 unique cohort studies",
@@ -525,7 +525,7 @@ const REFS={
 "auth": "Justin J Lang et al.",
 "src": "British Journal of Sports Medicine",
 "url": "https://doi.org/10.1136/bjsports-2023-107849",
-"read": "FT"
+"read": "FULL"
 },
 "lauersen": {
 "title": "The effectiveness of exercise interventions to prevent sports injuries: a systematic review and meta-analysis of randomised controlled trials",
@@ -565,7 +565,7 @@ const REFS={
 "auth": "Meng Thiam Lim et al.",
 "src": "Nutrients",
 "url": "https://doi.org/10.3390/nu13020661",
-"read": "FT"
+"read": "FULL"
 },
 "lonA0": {
 "title": "Loneliness and Social Isolation as Risk Factors for Mortality",
@@ -581,7 +581,7 @@ const REFS={
 "auth": "Laura Alejandra Rico-Uribe et al.",
 "src": "PLoS ONE",
 "url": "https://doi.org/10.1371/journal.pone.0190033",
-"read": "FT"
+"read": "FULL"
 },
 "lopezload": {
 "title": "Resistance Training Load Effects on Muscle Hypertrophy and Strength Gain: Systematic Review and Network Meta-analysis",
@@ -589,7 +589,7 @@ const REFS={
 "auth": "Pedro Lopez et al.",
 "src": "Medicine & Science in Sports & Exercise",
 "url": "https://doi.org/10.1249/mss.0000000000002585",
-"read": "FT"
+"read": "FULL"
 },
 "lossA2": {
 "title": "A Systematic Review of Dietary Protein During Caloric Restriction in Resistance Trained Lean Athletes: A Case for Higher Intakes",
@@ -605,7 +605,7 @@ const REFS={
 "auth": "Gordon I. Smith et al.",
 "src": "Obesity",
 "url": "https://doi.org/10.1002/oby.22169",
-"read": "FT"
+"read": "FULL"
 },
 "mandsager": {
 "title": "Association of Cardiorespiratory Fitness With Long-term Mortality Among Adults Undergoing Exercise Treadmill Testing",
@@ -613,7 +613,7 @@ const REFS={
 "auth": "Kyle Mandsager et al.",
 "src": "JAMA Network Open",
 "url": "https://doi.org/10.1001/jamanetworkopen.2018.3605",
-"read": "FT"
+"read": "FULL"
 },
 "massA5": {
 "title": "Human skeletal muscle size and architecture: Variability and interdependence",
@@ -629,7 +629,7 @@ const REFS={
 "auth": "Ronald J Maughan et al.",
 "src": "British Journal of Sports Medicine",
 "url": "https://doi.org/10.1136/bjsports-2018-099027",
-"read": "FT"
+"read": "FULL"
 },
 "menst": {
 "title": "The Effects of Menstrual Cycle Phase on Exercise Performance in Eumenorrheic Women: A Systematic Review and Meta-Analysis",
@@ -637,7 +637,7 @@ const REFS={
 "auth": "Kelly Lee McNulty et al.",
 "src": "Sports Medicine",
 "url": "https://doi.org/10.1007/s40279-020-01319-3",
-"read": "FT"
+"read": "FULL"
 },
 "mindose": {
 "title": "Maintaining Physical Performance: The Minimal Dose of Exercise Needed to Preserve Endurance and Strength Over Time",
@@ -653,7 +653,7 @@ const REFS={
 "auth": "Haruki Momma et al.",
 "src": "British Journal of Sports Medicine",
 "url": "https://doi.org/10.1136/bjsports-2021-105061",
-"read": "FT"
+"read": "FULL"
 },
 "morton": {
 "title": "A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults",
@@ -661,7 +661,7 @@ const REFS={
 "auth": "Robert W Morton et al.",
 "src": "British Journal of Sports Medicine",
 "url": "https://doi.org/10.1136/bjsports-2017-097608",
-"read": "FT"
+"read": "FULL"
 },
 "morton2016": {
 "title": "Neither load nor systemic hormones determine resistance training-mediated hypertrophy or strength gains in resistance-trained young men",
@@ -669,7 +669,7 @@ const REFS={
 "auth": "Robert W. Morton et al.",
 "src": "Journal of Applied Physiology",
 "url": "https://doi.org/10.1152/japplphysiol.00154.2016",
-"read": "FT"
+"read": "FULL"
 },
 "murphydef": {
 "title": "Energy deficiency impairs resistance training gains in lean mass but not strength: A meta‐analysis and meta‐regression",
@@ -693,7 +693,7 @@ const REFS={
 "auth": "Arlet V. Nedeltcheva et al.",
 "src": "Annals of Internal Medicine",
 "url": "https://doi.org/10.7326/0003-4819-153-7-201010050-00006",
-"read": "FT"
+"read": "FULL"
 },
 "nunes": {
 "title": "Systematic review and meta‐analysis of protein intake to support muscle mass and function in healthy adults",
@@ -701,7 +701,7 @@ const REFS={
 "auth": "Everson A. Nunes et al.",
 "src": "Journal of Cachexia Sarcopenia and Muscle",
 "url": "https://doi.org/10.1002/jcsm.12922",
-"read": "FT"
+"read": "FULL"
 },
 "paluch": {
 "title": "Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts",
@@ -709,7 +709,7 @@ const REFS={
 "auth": "Amanda E Paluch et al.",
 "src": "The Lancet Public Health",
 "url": "https://doi.org/10.1016/s2468-2667(21)00302-9",
-"read": "FT"
+"read": "FULL"
 },
 "perA2": {
 "title": "Periodized Resistance Training for Enhancing Skeletal Muscle Hypertrophy and Strength: A Mini-Review",
@@ -717,7 +717,7 @@ const REFS={
 "auth": "Jonathan W. Evans",
 "src": "Frontiers in Physiology",
 "url": "https://doi.org/10.3389/fphys.2019.00013",
-"read": "FT"
+"read": "FULL"
 },
 "peterson": {
 "title": "Resistance exercise for muscular strength in older adults: A meta-analysis",
@@ -725,7 +725,7 @@ const REFS={
 "auth": "Mark D. Peterson et al.",
 "src": "Ageing Research Reviews",
 "url": "https://doi.org/10.1016/j.arr.2010.03.004",
-"read": "FT"
+"read": "FULL"
 },
 "pontzer": {
 "title": "Daily energy expenditure through the human life course",
@@ -733,7 +733,7 @@ const REFS={
 "auth": "Herman Pontzer et al.",
 "src": "Science",
 "url": "https://doi.org/10.1126/science.abe5017",
-"read": "FT"
+"read": "FULL"
 },
 "predimed": {
 "title": "Primary Prevention of Cardiovascular Disease with a Mediterranean Diet Supplemented with Extra-Virgin Olive Oil or Nuts",
@@ -773,7 +773,7 @@ const REFS={
 "auth": "Martin C. Refalo et al.",
 "src": "Sports Medicine",
 "url": "https://doi.org/10.1007/s40279-022-01784-y",
-"read": "FT"
+"read": "FULL"
 },
 "regional": {
 "title": "Regional Hypertrophy, the Inhomogeneous Muscle Growth: A Systematic Review",
@@ -845,7 +845,7 @@ const REFS={
 "auth": "Brad J Schoenfeld et al.",
 "src": "SAGE Open Medicine",
 "url": "https://doi.org/10.1177/2050312120901559",
-"read": "FT"
+"read": "FULL"
 },
 "rom2": {
 "title": "Partial Vs Full Range of Motion Resistance Training: A Systematic Review and Meta-Analysis",
@@ -869,7 +869,7 @@ const REFS={
 "auth": "Frank M. Sacks et al.",
 "src": "New England Journal of Medicine",
 "url": "https://doi.org/10.1056/nejmoa0804748",
-"read": "FT"
+"read": "FULL"
 },
 "satcell": {
 "title": "Satellite cell depletion prevents fiber hypertrophy in skeletal muscle",
@@ -893,7 +893,7 @@ const REFS={
 "auth": "Brad Jon Schoenfeld et al.",
 "src": "Journal of the International Society of Sports Nutrition",
 "url": "https://doi.org/10.1186/s12970-018-0215-1",
-"read": "FT"
+"read": "FULL"
 },
 "schoenfreq": {
 "title": "How many times per week should a muscle be trained to maximize muscle hypertrophy? A systematic review and meta-analysis of studies examining the effects of resistance training frequency",
@@ -925,7 +925,7 @@ const REFS={
 "auth": "Brad Jon Schoenfeld et al.",
 "src": "Journal of the International Society of Sports Nutrition",
 "url": "https://doi.org/10.1186/1550-2783-10-53",
-"read": "FT"
+"read": "FULL"
 },
 "schoenvol": {
 "title": "Dose-response relationship between weekly resistance training volume and increases in muscle mass: A systematic review and meta-analysis",
@@ -941,7 +941,7 @@ const REFS={
 "auth": "Moritz Schumann et al.",
 "src": "Sports Medicine",
 "url": "https://doi.org/10.1007/s40279-021-01587-7",
-"read": "FT"
+"read": "FULL"
 },
 "selfsel": {
 "title": "Estimating Repetitions in Reserve for Resistance Exercise",
@@ -965,7 +965,7 @@ const REFS={
 "auth": "Richard Patterson et al.",
 "src": "European Journal of Epidemiology",
 "url": "https://doi.org/10.1007/s10654-018-0380-1",
-"read": "FT"
+"read": "FULL"
 },
 "sitA5": {
 "title": "Joint associations of accelerometer-measured physical activity and sedentary time with all-cause mortality: a harmonised meta-analysis in more than 44 000 middle-aged and older individuals",
@@ -973,7 +973,7 @@ const REFS={
 "auth": "Ulf Ekelund et al.",
 "src": "British Journal of Sports Medicine",
 "url": "https://doi.org/10.1136/bjsports-2020-103270",
-"read": "FT"
+"read": "FULL"
 },
 "smokeA1": {
 "title": "Associations of healthy lifestyle and socioeconomic status with mortality and incident cardiovascular disease: two prospective cohort studies",
@@ -981,7 +981,7 @@ const REFS={
 "auth": "Yan-Bo Zhang et al.",
 "src": "BMJ",
 "url": "https://doi.org/10.1136/bmj.n604",
-"read": "FT"
+"read": "FULL"
 },
 "smokeA3": {
 "title": "Healthy lifestyle and life expectancy free of cancer, cardiovascular disease, and type 2 diabetes: prospective cohort study",
@@ -989,7 +989,7 @@ const REFS={
 "auth": "Yanping Li et al.",
 "src": "BMJ",
 "url": "https://doi.org/10.1136/bmj.l6669",
-"read": "FT"
+"read": "FULL"
 },
 "smokeA6": {
 "title": "Combined lifestyle factors, all-cause mortality and cardiovascular disease: a systematic review and meta-analysis of prospective cohort studies",
@@ -1005,7 +1005,7 @@ const REFS={
 "auth": "Ryoichi Tagawa et al.",
 "src": "Nutrition Reviews",
 "url": "https://doi.org/10.1093/nutrit/nuaa104",
-"read": "FT"
+"read": "FULL"
 },
 "tempoA4": {
 "title": "Muscle fibre activation is unaffected by load and repetition duration when resistance exercise is performed to task failure",
@@ -1021,7 +1021,7 @@ const REFS={
 "auth": "Sebastian Bohm et al.",
 "src": "Sports Medicine - Open",
 "url": "https://doi.org/10.1186/s40798-015-0009-9",
-"read": "FT"
+"read": "FULL"
 },
 "tre": {
 "title": "Calorie Restriction with or without Time-Restricted Eating in Weight Loss",
@@ -1037,7 +1037,7 @@ const REFS={
 "auth": "Jorn Trommelen et al.",
 "src": "Cell Reports Medicine",
 "url": "https://doi.org/10.1016/j.xcrm.2023.101324",
-"read": "FT"
+"read": "FULL"
 },
 "upfumb": {
 "title": "Ultra-processed food exposure and adverse health outcomes: umbrella review of epidemiological meta-analyses",
@@ -1045,7 +1045,7 @@ const REFS={
 "auth": "Melissa M Lane et al.",
 "src": "BMJ",
 "url": "https://doi.org/10.1136/bmj-2023-077310",
-"read": "ABS"
+"read": "FULL"
 },
 "vital": {
 "title": "Omega-3 fatty acids for the primary and secondary prevention of cardiovascular disease",
@@ -1061,7 +1061,7 @@ const REFS={
 "auth": "JoAnn E. Manson et al.",
 "src": "New England Journal of Medicine",
 "url": "https://doi.org/10.1056/nejmoa1809944",
-"read": "FT"
+"read": "FULL"
 },
 "vitdmort": {
 "title": "Association between vitamin D supplementation and mortality: systematic review and meta-analysis",
@@ -1069,7 +1069,7 @@ const REFS={
 "auth": "Yu Zhang et al.",
 "src": "BMJ",
 "url": "https://doi.org/10.1136/bmj.l4673",
-"read": "FT"
+"read": "FULL"
 },
 "wackertrig": {
 "title": "Stimuli and sensors that initiate skeletal muscle hypertrophy following resistance exercise",
@@ -1085,7 +1085,7 @@ const REFS={
 "auth": "Daniel W. D. West et al.",
 "src": "European Journal of Applied Physiology",
 "url": "https://doi.org/10.1007/s00421-011-2246-z",
-"read": "FT"
+"read": "FULL"
 },
 "who": {
 "title": "World Health Organization 2020 guidelines on physical activity and sedentary behaviour",
@@ -1093,7 +1093,7 @@ const REFS={
 "auth": "Fiona C Bull et al.",
 "src": "British Journal of Sports Medicine",
 "url": "https://doi.org/10.1136/bjsports-2020-102955",
-"read": "FT"
+"read": "FULL"
 },
 "windred": {
 "title": "Sleep regularity is a stronger predictor of mortality risk than sleep duration: A prospective cohort study",
@@ -1101,7 +1101,7 @@ const REFS={
 "auth": "Daniel P Windred et al.",
 "src": "SLEEP",
 "url": "https://doi.org/10.1093/sleep/zsad253",
-"read": "FT"
+"read": "FULL"
 },
 "wolfe": {
 "title": "Branched-chain amino acids and muscle protein synthesis in humans: myth or reality?",
@@ -1109,7 +1109,7 @@ const REFS={
 "auth": "Robert R. Wolfe",
 "src": "Journal of the International Society of Sports Nutrition",
 "url": "https://doi.org/10.1186/s12970-017-0184-9",
-"read": "FT"
+"read": "FULL"
 },
 "wolflong": {
 "title": "Partial range of motion training elicits favorable improvements in muscular adaptations when carried out at long muscle lengths",
@@ -1125,7 +1125,7 @@ const REFS={
 "auth": "Jiawei Yin et al.",
 "src": "Journal of the American Heart Association",
 "url": "https://doi.org/10.1161/jaha.117.005947",
-"read": "FT"
+"read": "FULL"
 },
 "zhaoalc": {
 "title": "Association Between Daily Alcohol Intake and Risk of All-Cause Mortality",
@@ -1133,6 +1133,6 @@ const REFS={
 "auth": "Jinhui Zhao et al.",
 "src": "JAMA Network Open",
 "url": "https://doi.org/10.1001/jamanetworkopen.2023.6185",
-"read": "FT"
+"read": "FULL"
 }
 };

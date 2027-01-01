@@ -11,9 +11,9 @@ lim:{th:'ข้อจำกัด:',en:'Limits:'},alt:{th:'ดูย่อหน
 src:{th:'งานวิจัย',en:'Papers'},prev:{th:'บทก่อน',en:'Previous'},next:{th:'บทต่อไป',en:'Next'},
 glo:{th:'คลังคำศัพท์',en:'Glossary'},gloi:{th:'คำเทคนิคที่ใช้ในหนังสือ พร้อมความหมายสั้น ๆ',en:'The technical words in this book, in short plain meanings.'},find:{th:'ค้นหาคำศัพท์',en:'Find a word'},
 refs:{th:'งานวิจัยที่อ้างอิง',en:'Papers cited'},
-refi:{th:'ใต้แต่ละเรื่องบอกตรง ๆ ว่าอ่านถึงระดับไหน: อ่านบทคัดย่อและตรวจบางส่วนของฉบับเต็ม อ่านเฉพาะบทคัดย่อ หรือยังเปิดอ่านไม่ได้ ไม่มีเรื่องใดที่อ่านครบทุกหน้า',en:'Each entry says honestly how far it was read: abstract plus selected parts of the full text, abstract only, or not opened. No paper was read cover to cover.'},
-FT:{th:'อ่านบทคัดย่อ และตรวจบางส่วนของฉบับเต็ม',en:'Abstract read, plus selected parts of the full text.'},
-ABS:{th:'อ่านเฉพาะบทคัดย่อ ฉบับเต็มไม่เปิดให้อ่าน',en:'Abstract read only. The full text was not open.'},
+refi:{th:'ใต้แต่ละเรื่องบอกตรง ๆ ว่าอ่านถึงระดับไหน: อ่านฉบับเต็มตั้งแต่ต้นจนจบ อ่านเฉพาะบทคัดย่อ หรือยังเปิดอ่านไม่ได้ จาก 142 เรื่อง อ่านฉบับเต็มจนจบแล้ว 79 เรื่อง',en:'Each entry says honestly how far it was read: the full text from start to end, abstract only, or not opened. Of 142 papers, 79 were read in full.'},
+FULL:{th:'อ่านฉบับเต็มตั้งแต่ต้นจนจบ ไม่รวมไฟล์เสริม',en:'Full text read from start to end, without the extra files.'},
+ABS:{th:'อ่านเฉพาะบทคัดย่อ ยังเปิดฉบับเต็มไม่ได้',en:'Abstract read only. The full text could not be opened.'},
 NONE:{th:'ยังไม่ได้ตรวจ: เปิดอ่านเรื่องนี้ไม่ได้ ให้ถือว่าข้อความที่อ้างเป็นความรู้พื้นฐานที่ยังไม่ยืนยันกับต้นฉบับ',en:'Unchecked: this paper could not be opened. Treat what cites it as basic textbook knowledge not yet confirmed against the source.'},
 disc:{th:'หนังสือนี้ให้ความรู้ ไม่ใช่คำแนะนำทางการแพทย์ ถ้ามีโรคประจำตัว ตั้งครรภ์ กินยาประจำ หรือเจ็บหน้าอก หน้ามืด หรือหอบผิดปกติขณะออกแรง ให้พบแพทย์ก่อน เนื้อหาเขียนโดย AI จากงานวิจัยที่อ้างไว้ จึงควรเปิดต้นฉบับตรวจซ้ำก่อนใช้ตัดสินใจเรื่องสำคัญ',en:'This book is for learning and is not medical advice. See a doctor first if you have a health condition, are pregnant, take regular medicine, or get chest pain, faintness or unusual breathlessness with effort. An AI wrote it from the papers cited, so check the source before any important decision.'}
 };
