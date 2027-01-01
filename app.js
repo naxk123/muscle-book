@@ -8,7 +8,7 @@ const swapped={W:'สีกรมท่า',V:'Navy',B:'สีขาว',b:'whit
 let hue='start';const say=s=>s.replace(/~([RrQWVBb])/g,(m,k)=>INK[hue][k]);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),other=()=>L==='th'?'en':'th',t=k=>UI[k][L];
 // [ไทย|English] in Thai text = tap to swap. [term] in English text = highlight only.
-const rich=s=>esc(s).replace(/\[([^\]|]+)\|([^\]]+)\]/g,(m,a,b)=>`<span class="t" role="button" tabindex="0" data-a="${a}" data-b="${b}" aria-pressed="false">${a}</span>`).replace(/\[([^\]|]+)\]/g,'<b class="t">$1</b>');
+const rich=s=>esc(s).replace(/\[([^\]|]+)\|([^\]]+)\]/g,(m,a,b)=>`<span class="t" role="button" tabindex="0" data-a="${a}" data-b="${b}" aria-pressed="false">${a}</span>`).replace(/\[([^\]|]+)\]/g,(m,a)=>{const b=WORDS.term(a);return b?`<span class="t" role="button" tabindex="0" data-a="${a}" data-b="${esc(b)}" aria-pressed="false">${a}</span>`:`<b class="t">${a}</b>`});
 // ¶ separates the short paragraphs of a topic: opening, explanation in steps, summary
 const para=s=>`<div class="say">${s.split('¶').map(x=>`<p>${rich(x)}</p>`).join('')}</div>`;
 const order=[];CH.forEach(c=>c.subs.forEach(s=>s.refs.forEach(r=>{if(!order.includes(r))order.push(r)})));
@@ -33,7 +33,7 @@ const refs=()=>`<section class="paper"><div class="wrap"><h1>${t('refs')}</h1><p
 /* canvas stages: only what is on screen is drawn */
 let stages=[];
 let inked='';const ink=m=>{const k=hue+m;if(k!==inked){FX.use(hue,m);inked=k}};
-const paint=(s,sec)=>{const w=s.cv.clientWidth;if(!w)return;const d=Math.min(2,devicePixelRatio||1),W=Math.round(w*d),H=Math.round(w*.75*d);if(s.cv.width!==W||s.cv.height!==H){s.cv.width=W;s.cv.height=H}c=s.x;FX.big=w<560?1.12:1;ink(s.m);const u=moving?(sec/s.f.d)%1:s.f.still,k=W/400;c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,W,H);c.setTransform(k,0,0,k,0,0);c.globalAlpha=moving&&!s.f.flow?Math.min(1,(1-u)/.035):1;c.save();s.f.draw(u,moving?sec:u*s.f.d);c.restore();c.globalAlpha=1};
+const paint=(s,sec)=>{const w=s.cv.clientWidth;if(!w)return;const d=Math.min(2,devicePixelRatio||1),W=Math.round(w*d),H=Math.round(w*.75*d);if(s.cv.width!==W||s.cv.height!==H){s.cv.width=W;s.cv.height=H}c=s.x;FX.pair.clear();FX.flip=s.flip;FX.big=w<560?1.12:1;ink(s.m);const u=moving?(sec/s.f.d)%1:s.f.still,k=W/400;c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,W,H);c.setTransform(k,0,0,k,0,0);c.globalAlpha=moving&&!s.f.flow?Math.min(1,(1-u)/.035):1;c.save();s.f.draw(u,moving?sec:u*s.f.d);c.restore();c.globalAlpha=1};
 const seen=new IntersectionObserver(es=>es.forEach(e=>{const s=stages.find(s=>s.cv===e.target);if(!s)return;s.on=e.isIntersecting;if(s.on&&!moving)paint(s,0)}),{rootMargin:'60px'});
 const enter=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{rootMargin:'0px 0px -22% 0px'});
 let last=0;const tick=now=>{const dt=Math.min(.05,(now-last)/1000);last=now;if(moving)for(const s of stages)if(s.on){s.s+=dt;paint(s,s.s)}if(moving)lens(now/1000,dt);requestAnimationFrame(tick)};
@@ -67,12 +67,12 @@ const VIEWS=['home',...CH,'glossary','references'],turn=d=>{const y=goal??scroll
 let hand=false;for(const k of['wheel','touchstart','pointerdown','keydown'])addEventListener(k,e=>{hand=true;if(!e.key)goal=null},{passive:true});
 addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(!d||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||e.target.closest?.('input'))return;e.preventDefault();if(!e.repeat)turn(d)});
 $('#back').onclick=()=>turn(-1);$('#fwd').onclick=()=>turn(1);
-const where=y=>{const i=cur?cur.subs.findLastIndex(s=>document.getElementById(s.id)?.getBoundingClientRect().top<innerHeight*.5):-1,x=!cur?'':i<0?cur.t[L]:`${i+1}/${cur.subs.length} ${cur.subs[i].t[L]}`;if($('#at').textContent!==x)$('#at').textContent=x;$('#back').disabled=view==='home'&&y<24;$('#fwd').disabled=view==='references'&&y+innerHeight>document.documentElement.scrollHeight-4};
+let here='';const where=y=>{const i=cur?cur.subs.findLastIndex(s=>document.getElementById(s.id)?.getBoundingClientRect().top<innerHeight*.5):-1,x=!cur?'':i<0?cur.t[L]:`${i+1}/${cur.subs.length} ${cur.subs[i].t[L]}`;if(here!==x)$('#at').textContent=here=x;$('#back').disabled=view==='home'&&y<24;$('#fwd').disabled=view==='references'&&y+innerHeight>document.documentElement.scrollHeight-4};
 
 const viewOf=h=>h==='glossary'||h==='references'?h:h.startsWith('ref-')?'references':CH.find(c=>c.id===h||c.subs.some(s=>s.id===h))||'home';
 let view=null;
 const mount=()=>{seen.disconnect();enter.disconnect();FX.lang=L;const v=view;cur=typeof v==='object'?v:null;if(cur)hue=GENRE[cur.id];root.dataset.c=cur?hue:'book';main.innerHTML=v==='glossary'?gl():v==='references'?refs():cur?chap(cur):home();
- stages=$$('canvas[data-fig],canvas[data-map]').map(cv=>({cv,x:cv.getContext('2d'),f:cv.dataset.fig?FIG[cv.dataset.fig]:MAP[cv.dataset.map],s:0,on:false,m:!!cv.dataset.map}));stages.forEach(s=>seen.observe(s.cv));$$('.sub').forEach(s=>enter.observe(s));
+ stages=$$('canvas[data-fig],canvas[data-map]').map(cv=>({cv,x:cv.getContext('2d'),f:cv.dataset.fig?FIG[cv.dataset.fig]:MAP[cv.dataset.map],s:0,on:false,flip:new Set(),m:!!cv.dataset.map}));stages.forEach(s=>seen.observe(s.cv));$$('.sub').forEach(s=>enter.observe(s));
  const pr=$('#prog');pr.hidden=!cur;pr.innerHTML=cur?cur.subs.map(s=>`<a href="#${s.id}" aria-label="${esc(s.t[L])}" title="${esc(s.t[L])}"><b></b></a>`).join(''):'';pr.setAttribute('aria-label',t('map'));cover();wallSize();lines();fit();film();document.title=cur?cur.t[L]:t('title')};
 const land=h=>{const e=h&&document.getElementById(h);if(tail){tail=false;scrollTo({top:stops().pop(),behavior:'instant'})}else if(e&&h!==cur?.id)e.scrollIntoView({behavior:'instant'});else scrollTo({top:0,behavior:'instant'});onScroll()};
 const film=()=>{const v=$('.hero video');if(v)moving?v.play().catch(()=>{}):v.pause()};
@@ -95,8 +95,22 @@ const wallSize=()=>$$('.f').forEach(f=>f.style.setProperty('--h',$('.in',f).offs
 main.addEventListener('pointerover',e=>{const f=e.target.closest('.f');if(f&&e.pointerType==='mouse'&&innerWidth>900&&!f.classList.contains('on'))open(f);const k=e.target.closest('.plate [data-k]')?.dataset.k;$$('.plate [data-k]').forEach(x=>x.classList.toggle('hot',!!k&&x.dataset.k===k))});
 main.addEventListener('focusin',e=>{const f=e.target.closest('.f');if(f&&innerWidth>900)open(f)});
 main.addEventListener('click',e=>{const b=e.target.closest('button,[data-a]');if(!b)return;const f=b.closest('.f');if(f){open(innerWidth<=900&&f.classList.contains('on')?null:f);return}
- if(b.dataset.a){const on=b.classList.toggle('on');b.textContent=on?b.dataset.b:b.dataset.a;b.lang=on?'en':'th';b.setAttribute('aria-pressed',on)}
+ if(b.dataset.a){const on=b.classList.toggle('on');b.textContent=on?b.dataset.b:b.dataset.a;b.lang=THAI.test(b.textContent)?'th':'en';b.setAttribute('aria-pressed',on)}
  if(b.dataset.alt){const s=CH.flatMap(c=>c.subs).find(s=>s.id===b.dataset.alt),d=$('.alt',b.closest('.sub')),op=d.hidden,o=other();d.hidden=!op;b.setAttribute('aria-expanded',op);b.textContent=t(op?'hide':'alt');if(op){d.lang=o;d.innerHTML=`${para(s[o])}<p><b>${UI.lim[o]}</b> ${rich(s.lim[o])}</p>`}fit([b.closest('.sub')])}});
+/* tap any word to see it in the other language, tap again to go back. On a button or a link, press and hold. */
+const THAI=/[\u0E00-\u0E7F]/,cuts=new Map();
+const pieces=s=>{if(!cuts.has(s)){const out=[];for(const m of s.matchAll(/[\u0E00-\u0E7F]+|[A-Za-z0-9][A-Za-z0-9'’]*(?:-[A-Za-z0-9'’]+)*/g)){let i=m.index;if(THAI.test(m[0]))for(const[t,ok]of WORDS.cut(m[0])){if(ok)out.push([i,i+t.length,WORDS.TH[t]]);i+=t.length}else if(/[A-Za-z]/.test(m[0])){const w=WORDS.eng(m[0]);if(w)out.push([i,i+m[0].length,w]);else for(const p of m[0].split('-')){const q=/[A-Za-z]/.test(p)&&WORDS.eng(p);if(q)out.push([i,i+p.length,q]);i+=p.length+1}}}cuts.set(s,out)}return cuts.get(s)};
+const wordAt=(el,x,y)=>{const r=document.createRange(),hit=()=>[...r.getClientRects()].some(q=>x>=q.left&&x<=q.right&&y>=q.top&&y<=q.bottom);for(const n of el.childNodes)if(n.nodeType===3){r.selectNodeContents(n);if(!hit())continue;for(const[a,b,to]of pieces(n.data)){r.setStart(n,a);r.setEnd(n,b);if(hit())return{r,to}}}return null};
+const flip=(el,x,y)=>{const o=el.closest('.w');if(o){const p=o.parentNode;o.replaceWith(o.dataset.w);p.normalize();return true}const h=wordAt(el,x,y);if(!h)return false;const e=document.createElement('span');e.className='w';e.dataset.w=h.r.toString();e.textContent=h.to;e.lang=THAI.test(h.to)?'th':'en';h.r.deleteContents();h.r.insertNode(e);return true};
+const label=(cv,x,y)=>{const s=stages.find(s=>s.cv===cv);if(!s)return;const b=cv.getBoundingClientRect(),X=(x-b.left)/b.width*400,Y=(y-b.top)/b.height*300;FX.log=[];paint(s,s.s);const q=FX.log.find(l=>X>l.x-6&&X<l.x+l.w+6&&Y>l.y-6&&Y<l.y+l.h+6);FX.log=null;if(!q||!FX.pair.has(q.own))return;const k=FX.key(q.own);if(!s.flip.delete(k))s.flip.add(k);paint(s,s.s)};
+document.addEventListener('click',e=>{const el=e.target;if(el.closest('a,button,input,label,[data-a]')||String(getSelection()))return;if(el.matches('canvas'))label(el,e.clientX,e.clientY);else flip(el,e.clientX,e.clientY)});
+let press=0,held=false,from=null;const drop=()=>{clearTimeout(press);press=0};
+document.addEventListener('pointerdown',e=>{held=false;drop();if(e.button||!e.target.closest('a,button'))return;from=e;press=setTimeout(()=>{press=0;held=flip(e.target,e.clientX,e.clientY)},450)});
+document.addEventListener('pointermove',e=>{if(press&&Math.hypot(e.clientX-from.clientX,e.clientY-from.clientY)>10)drop()});for(const k of['pointerup','pointercancel','scroll'])document.addEventListener(k,drop,{passive:true});
+document.addEventListener('click',e=>{if(held){held=false;e.preventDefault();e.stopPropagation()}},true);
+document.addEventListener('contextmenu',e=>{if((press||held)&&from?.pointerType==='touch')e.preventDefault()});document.addEventListener('dragstart',e=>{if(press||held)e.preventDefault()});
+// with a mouse, the word under the pointer gets a dotted line
+if(window.Highlight&&CSS.highlights){let wait=0;document.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse'||wait)return;wait=requestAnimationFrame(()=>{wait=0;const h=e.target.closest?.('a,button,canvas,[data-a]')?null:wordAt(e.target,e.clientX,e.clientY);h?CSS.highlights.set('word',new Highlight(h.r)):CSS.highlights.delete('word')})})}
 main.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.dataset.a){e.preventDefault();e.target.click()}});
 main.addEventListener('input',e=>{if(e.target.id!=='find')return;const q=e.target.value.trim().toLowerCase();$$('dt').forEach(d=>{const x=d.nextElementSibling,ok=(d.textContent+x.textContent).toLowerCase().includes(q);d.style.display=x.style.display=ok?'':'none'})});
 let rs=0;addEventListener('resize',()=>{clearTimeout(rs);rs=setTimeout(()=>{lines();wallSize();fit();redraw();if(cov&&!moving)cover()},80)});

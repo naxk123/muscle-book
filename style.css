@@ -76,6 +76,8 @@ p{margin:0}a{color:inherit}button{font:inherit;color:inherit;background:none;bor
 .say p,.lim,.alt p,.how,.lead,#disc,.hero .ht p:last-child{text-indent:2.2em}
 .t{text-indent:0;font:inherit;font-weight:700;display:inline;text-align:inherit;line-height:1.5;color:var(--w);padding:0 .24em;margin:0 .04em;background:linear-gradient(var(--r),var(--r)) 0 0/0 100% no-repeat;-webkit-box-decoration-break:clone;box-decoration-break:clone;transition:background-size .6s var(--e),color .3s .1s}
 .in .t,.alt .t,td .t,.hero .t{background-size:100% 100%;color:var(--on)}
+.w{background:var(--w);color:var(--k);padding:0 .2em;margin:0 .06em;-webkit-box-decoration-break:clone;box-decoration-break:clone;text-indent:0;cursor:pointer}.paper .w,.lim .w,.two a:first-child .w,.lang [aria-pressed=true] .w{background:var(--k);color:var(--w)}
+::highlight(word){text-decoration:underline dotted 2px}a,button{-webkit-touch-callout:none}a:not(.refs a),button{-webkit-user-select:none;user-select:none}
 [data-a]{cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;text-decoration:underline dotted 2px currentColor;text-underline-offset:.3em}[data-a].on{background:var(--w);color:var(--k);text-decoration-color:var(--k)}
 .lim{margin-top:26px!important;padding:16px 20px;background:var(--w);color:var(--k);font-size:16px;line-height:1.7}.lim b{font-weight:700}
 .foot{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-top:16px;font-size:16px}.foot button{border:1.5px solid var(--w);min-height:44px;padding:0 16px;font-size:15px;font-weight:600}.foot button:hover{background:var(--w);color:var(--k)}.foot a{padding:9px 5px;min-width:34px;text-align:center;text-underline-offset:4px}

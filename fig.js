@@ -1,5 +1,5 @@
 // Drawing kit for the lesson animations. Every figure is drawn on a 400 x 300 stage in navy, white and the colour of its part of the book.
-const FIG={},MAP={},FX={lang:'th',log:null};
+const FIG={},MAP={},FX={lang:'th',log:null,pair:new Map(),flip:null,key:s=>s.replace(/[\d.,:]+/g,'#')};
 // One set per part of the book: k ground, w structure, r accent, s = r on the navy stage if it must be lighter, on = what is written on the accent.
 // On a light accent the maps swap ground and structure. Muscle (MC) is red in every part.
 const PAL={};for(const[n,r,on,s]of[['start',[91,184,255],'k'],['move',[230,24,36],'w',[244,50,58]],['eat',[245,184,46],'k'],['long',[60,203,127],'k']])PAL[n]={k:[10,20,48],w:[255,255,255],r,on,s:s||r};
@@ -7,7 +7,7 @@ let W,K,R,O,MC,wa,ra,ka,dr,gr,dm;
 FX.use=(name,map)=>{const p=PAL[name],s=map&&p.on==='k',k=s?p.w:p.k,w=s?p.k:p.w,r=map?p.r:p.s,m=map?[208,24,38]:[244,50,58],f=(q,a)=>`rgba(${q},${a})`,mix=(a,b,t)=>`rgb(${a.map((v,i)=>Math.round(v+(b[i]-v)*t))})`;W=f(w,1);K=f(k,1);R=f(r,1);O=f(p[p.on],1);MC=f(m,1);wa=a=>f(w,a);ra=a=>f(r,a);ka=a=>f(k,a);dr=t=>mix(k,r,t);gr=t=>mix(k,w,t);dm=t=>mix(k,m,t)};
 FX.use('move');
 let c;                                              // current canvas context
-const T=(th,en)=>FX.lang==='th'?th:en;
+const T=(th,en)=>{FX.pair.set(th,en).set(en,th);return FX.lang==='th'?th:en};
 const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),lp=(a,b,t)=>a+(b-a)*t,ez=x=>x*x*(3-2*x),sg=(u,a,b)=>ez(cl((u-a)/(b-a))),hs=i=>{const s=Math.sin(i*127.1+11.7)*43758.5453;return s-Math.floor(s)},wv=u=>.5-.5*Math.cos(u*Math.PI*2),PI=Math.PI,TAU=PI*2;
 const ln=(p,col=W,lw=2,dash)=>{c.beginPath();p.forEach(([x,y],i)=>i?c.lineTo(x,y):c.moveTo(x,y));c.strokeStyle=col;c.lineWidth=lw;c.lineCap=dash?'butt':'round';c.lineJoin='round';c.setLineDash(dash||[]);c.stroke();c.setLineDash([])};
 const ci=(x,y,r,fill,st,lw=2)=>{c.beginPath();c.arc(x,y,Math.max(0,r),0,TAU);if(fill){c.fillStyle=fill;c.fill()}if(st){c.strokeStyle=st;c.lineWidth=lw;c.stroke()}};
@@ -19,7 +19,7 @@ const ac=(x,y,r,a,b,col,lw)=>{c.beginPath();c.arc(x,y,r,a,b);c.strokeStyle=col;c
 const pie=(x,y,r,a,b,fill)=>{c.beginPath();c.moveTo(x,y);c.arc(x,y,r,a,b);c.closePath();c.fillStyle=fill;c.fill()};
 const aw=(x1,y1,x2,y2,col=W,lw=2,h=7)=>{const a=Math.atan2(y2-y1,x2-x1);ln([[x1,y1],[x2-h*.7*Math.cos(a),y2-h*.7*Math.sin(a)]],col,lw);po([[x2,y2],[x2-h*1.4*Math.cos(a-.45),y2-h*1.4*Math.sin(a-.45)],[x2-h*1.4*Math.cos(a+.45),y2-h*1.4*Math.sin(a+.45)]],col)};
 // Text shrinks to stay on the stage. o: s size, c colour, a align, w weight, m max width, f display face
-const tx=(s,x,y,o={})=>{s=String(s);const a=o.a||'center',size=(o.s||14)*((o.s||14)<17?FX.big||1:1),m=o.m||(a==='center'?2*Math.min(x,400-x)-10:a==='left'?396-x:x-4);const face=o.f?'Fahkwang,"IBM Plex Sans Thai Looped",sans-serif':'"IBM Plex Sans Thai Looped","Noto Sans Thai",sans-serif';const L=s.split('\n'),set=z=>c.font=`${o.w||(o.f?700:600)} ${z}px ${face}`;set(size);const wd=Math.max(...L.map(l=>c.measureText(l).width));let z=size;if(wd>m){z=Math.max(9,size*m/wd);set(z)}c.textAlign=a;c.textBaseline='middle';c.fillStyle=o.c||W;L.forEach((l,i)=>{const yy=y+(i-(L.length-1)/2)*z*1.45;c.fillText(l,x,yy);if(FX.log&&c.globalAlpha>.3){const w=c.measureText(l).width;FX.log.push({l,x:a==='center'?x-w/2:a==='left'?x:x-w,y:yy-z*.55,w,h:z*1.1,z})}})};
+const tx=(s,x,y,o={})=>{s=String(s);const own=s;if(FX.flip?.has(FX.key(s)))s=FX.pair.get(s)||s;const a=o.a||'center',size=(o.s||14)*((o.s||14)<17?FX.big||1:1),m=o.m||(a==='center'?2*Math.min(x,400-x)-10:a==='left'?396-x:x-4);const face=o.f?'Fahkwang,"IBM Plex Sans Thai Looped",sans-serif':'"IBM Plex Sans Thai Looped","Noto Sans Thai",sans-serif';const L=s.split('\n'),set=z=>c.font=`${o.w||(o.f?700:600)} ${z}px ${face}`;set(size);const wd=Math.max(...L.map(l=>c.measureText(l).width));let z=size;if(wd>m){z=Math.max(9,size*m/wd);set(z)}c.textAlign=a;c.textBaseline='middle';c.fillStyle=o.c||W;L.forEach((l,i)=>{const yy=y+(i-(L.length-1)/2)*z*1.45;c.fillText(l,x,yy);if(FX.log&&c.globalAlpha>.3){const w=c.measureText(l).width;FX.log.push({own,l,x:a==='center'?x-w/2:a==='left'?x:x-w,y:yy-z*.55,w,h:z*1.1,z})}})};
 const big=(s,x,y,z=34,col=W,a='center')=>tx(s,x,y,{s:z,c:col,a,f:1});
 const al=(v,f)=>{const g=c.globalAlpha;c.globalAlpha=g*cl(v);f();c.globalAlpha=g};
 // tapered limb between two joints
