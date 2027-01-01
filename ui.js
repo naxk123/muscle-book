@@ -11,7 +11,7 @@ lim:{th:'ข้อจำกัด:',en:'Limits:'},alt:{th:'ดูย่อหน
 src:{th:'งานวิจัย',en:'Papers'},prev:{th:'บทก่อน',en:'Previous'},next:{th:'บทต่อไป',en:'Next'},
 glo:{th:'คลังคำศัพท์',en:'Glossary'},gloi:{th:'คำเทคนิคที่ใช้ในหนังสือ พร้อมความหมายสั้น ๆ',en:'The technical words in this book, in short plain meanings.'},find:{th:'ค้นหาคำศัพท์',en:'Find a word'},
 refs:{th:'งานวิจัยที่อ้างอิง',en:'Papers cited'},
-refi:{th:'ใต้แต่ละเรื่องบอกตรง ๆ ว่าอ่านถึงระดับไหน: อ่านฉบับเต็มตั้งแต่ต้นจนจบ อ่านเฉพาะบทคัดย่อ หรือยังเปิดอ่านไม่ได้ จาก 142 เรื่อง อ่านฉบับเต็มจนจบแล้ว 112 เรื่อง',en:'Each entry says honestly how far it was read: the full text from start to end, abstract only, or not opened. Of 142 papers, 112 were read in full.'},
+refi:{th:'ใต้แต่ละเรื่องบอกตรง ๆ ว่าอ่านถึงระดับไหน: อ่านฉบับเต็มตั้งแต่ต้นจนจบ อ่านเฉพาะบทคัดย่อ หรือยังเปิดอ่านไม่ได้ จาก 142 เรื่อง อ่านฉบับเต็มจนจบแล้ว 119 เรื่อง',en:'Each entry says honestly how far it was read: the full text from start to end, abstract only, or not opened. Of 142 papers, 119 were read in full.'},
 FULL:{th:'อ่านฉบับเต็มตั้งแต่ต้นจนจบ ไม่รวมไฟล์เสริม',en:'Full text read from start to end, without the extra files.'},
 ABS:{th:'อ่านเฉพาะบทคัดย่อ ยังเปิดฉบับเต็มไม่ได้',en:'Abstract read only. The full text could not be opened.'},
 NONE:{th:'ยังไม่ได้ตรวจ: เปิดอ่านเรื่องนี้ไม่ได้ ให้ถือว่าข้อความที่อ้างเป็นความรู้พื้นฐานที่ยังไม่ยืนยันกับต้นฉบับ',en:'Unchecked: this paper could not be opened. Treat what cites it as basic textbook knowledge not yet confirmed against the source.'},

@@ -69,7 +69,7 @@ const REFS={
 "auth": "Christopher Barakat et al.",
 "src": "Strength and conditioning journal",
 "url": "https://doi.org/10.1519/ssc.0000000000000584",
-"read": "ABS"
+"read": "FULL"
 },
 "baz": {
 "title": "A Systematic Review of the Effects of Different Resistance Training Volumes on Muscle Hypertrophy",
@@ -133,7 +133,7 @@ const REFS={
 "auth": "Witalo Kassiano et al.",
 "src": "The Journal of Strength and Conditioning Research",
 "url": "https://doi.org/10.1519/jsc.0000000000004460",
-"read": "ABS"
+"read": "FULL"
 },
 "craven": {
 "title": "Effects of Acute Sleep Loss on Physical Performance: A Systematic and Meta-Analytical Review",
@@ -533,7 +533,7 @@ const REFS={
 "auth": "Jeppe Bo Lauersen et al.",
 "src": "British Journal of Sports Medicine",
 "url": "https://doi.org/10.1136/bjsports-2013-092538",
-"read": "ABS"
+"read": "FULL"
 },
 "lauersen2": {
 "title": "Strength training as superior, dose-dependent and safe prevention of acute and overuse sports injuries: a systematic review, qualitative analysis and meta-analysis",
@@ -549,7 +549,7 @@ const REFS={
 "auth": "Steven W. Lichtman et al.",
 "src": "New England Journal of Medicine",
 "url": "https://doi.org/10.1056/nejm199212313272701",
-"read": "ABS"
+"read": "FULL"
 },
 "liftmor": {
 "title": "High-Intensity Resistance and Impact Training Improves Bone Mineral Density and Physical Function in Postmenopausal Women With Osteopenia and Osteoporosis: The LIFTMOR Randomized Controlled Trial",
@@ -645,7 +645,7 @@ const REFS={
 "auth": "Barry A. Spiering et al.",
 "src": "The Journal of Strength and Conditioning Research",
 "url": "https://doi.org/10.1519/jsc.0000000000003964",
-"read": "ABS"
+"read": "FULL"
 },
 "momma": {
 "title": "Muscle-strengthening activities are associated with lower risk and mortality in major non-communicable diseases: a systematic review and meta-analysis of cohort studies",
@@ -957,7 +957,7 @@ const REFS={
 "auth": "Michael G. Silverman et al.",
 "src": "JAMA",
 "url": "https://doi.org/10.1001/jama.2016.13985",
-"read": "ABS"
+"read": "FULL"
 },
 "sitA2": {
 "title": "Sedentary behaviour and risk of all-cause, cardiovascular and cancer mortality, and incident type 2 diabetes: a systematic review and dose response meta-analysis",
@@ -1029,7 +1029,7 @@ const REFS={
 "auth": "Deying Liu et al.",
 "src": "New England Journal of Medicine",
 "url": "https://doi.org/10.1056/nejmoa2114833",
-"read": "ABS"
+"read": "FULL"
 },
 "trommelen": {
 "title": "The anabolic response to protein ingestion during recovery from exercise has no upper limit in magnitude and duration in vivo in humans",
