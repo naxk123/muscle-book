@@ -541,7 +541,7 @@ const REFS={
 "auth": "Jeppe Bo Lauersen et al.",
 "src": "British Journal of Sports Medicine",
 "url": "https://doi.org/10.1136/bjsports-2018-099078",
-"read": "ABS"
+"read": "FULL"
 },
 "lichtman": {
 "title": "Discrepancy between Self-Reported and Actual Caloric Intake and Exercise in Obese Subjects",
