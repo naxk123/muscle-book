@@ -17,7 +17,7 @@ const num=r=>order.indexOf(r)+1,PRINT=['evidence','muscle'];         // these tw
 
 /* pages */
 const table=T=>T?`<div class="scroll"><table><thead><tr>${T[L][0].map(x=>`<th>${rich(x)}</th>`).join('')}</tr></thead><tbody>${T[L].slice(1).map(r=>`<tr>${r.map(x=>`<td>${rich(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`:'';
-const sub=s=>`<section class="sub" id="${s.id}"><div class="wrap"><div class="tx"><h2>${esc(s.t[L])}</h2>${para(s[L])}<p class="lim"><b>${t('lim')}</b> ${rich(s.lim[L])}</p><div class="foot"><button data-alt="${s.id}" aria-expanded="false">${t('alt')}</button>${s.refs.length?`<span>${t('src')}</span>`+s.refs.map(r=>`<a href="#ref-${num(r)}" title="${esc(REFS[r]?.title||'')}">${num(r)}</a>`).join(''):''}</div><div class="alt" hidden></div></div><figure class="stage"><canvas data-fig="${s.id}" role="img" aria-label="${esc(say(FIG[s.id].cap[L]))}"></canvas><figcaption>${esc(say(FIG[s.id].cap[L]))}</figcaption></figure>${table(s.table)}</div></section>`;
+const sub=s=>`<section class="sub" id="${s.id}"><div class="wrap"><div class="tx"><h2>${esc(s.t[L])}</h2>${para(s[L])}<p class="lim"><b>${t('lim')}</b> ${rich(s.lim[L])}</p><div class="foot"><button data-alt="${s.id}" aria-expanded="false">${t('alt')}</button>${s.refs.length?`<span>${t('src')}</span>`+s.refs.map(r=>`<a href="#ref-${num(r)}" title="${esc(REFS[r]?.title||'')}">${num(r)}</a>`).join(''):''}</div><div class="alt" hidden></div></div><div class="side"><figure class="stage"><canvas data-fig="${s.id}" role="img" aria-label="${esc(say(FIG[s.id].cap[L]))}"></canvas><figcaption>${esc(say(FIG[s.id].cap[L]))}</figcaption></figure></div>${table(s.table)}</div></section>`;
 // put the side labels in the order whose lines cross least and miss the other pins
 const perms=a=>a.length<2?[a]:a.flatMap((x,i)=>perms([...a.slice(0,i),...a.slice(i+1)]).map(p=>[x,...p]));
 const side=(a,b,p)=>(b.x-a.x)*(p.y-a.y)-(b.y-a.y)*(p.x-a.x),away=(a,b,p)=>{const dx=b.x-a.x,dy=b.y-a.y,k=Math.max(0,Math.min(1,((p.x-a.x)*dx+(p.y-a.y)*dy)/(dx*dx+dy*dy)));return Math.hypot(a.x+k*dx-p.x,a.y+k*dy-p.y)};
@@ -49,15 +49,32 @@ const lines=()=>{const p=$('.plate');if(!p)return;const sv=$('.ls',p),b=p.getBou
 
 /* scroll: progress bar, hero drift */
 let cur=null,wait=0;
-const onScroll=()=>{wait=0;const y=scrollY;$('#top').classList.toggle('solid',y>40||!$('.cover,.hero'));const m=$('.hero .med');if(m&&moving&&y<innerHeight)m.style.transform=`translateY(${y*.28}px) scale(${1+y*.00012})`;if(cur)$$('#prog b').forEach((b,i)=>{const r=document.getElementById(cur.subs[i].id)?.getBoundingClientRect();if(r)b.style.setProperty('--p',Math.min(1,Math.max(0,(innerHeight*.5-r.top)/r.height)))})};
+const onScroll=()=>{wait=0;const y=scrollY;$('#top').classList.toggle('solid',y>40||!$('.cover,.hero'));const m=$('.hero .med');if(m&&moving&&y<innerHeight)m.style.transform=`translateY(${y*.28}px) scale(${1+y*.00012})`;if(cur)$$('#prog b').forEach((b,i)=>{const r=document.getElementById(cur.subs[i].id)?.getBoundingClientRect();if(r)b.style.setProperty('--p',Math.min(1,Math.max(0,(innerHeight*.5-r.top)/r.height)))});where(y)};
 addEventListener('scroll',()=>{wait||=requestAnimationFrame(onScroll)},{passive:true});
+
+/* turning pages: the buttons at the bottom or the arrow keys. A step brings up the first paragraph, picture or table row that is not fully on the screen yet. */
+const HEAD=69,TOP=96,GAP=82,BAR=56;let tail=false,goal=null,rest=0;
+const blocks=()=>{const y=scrollY,box=e=>{const r=e.getBoundingClientRect();return{top:r.top+y,bottom:r.bottom+y,h:r.height}},out=[];
+ for(const s of $$('.map,.sub,.cont,.two,.paper')){const wide=innerWidth>900,whole=e=>e.closest('table').offsetHeight<innerHeight-BAR-GAP-10,q=$$('h1,h2,.lead,.art,.plate li,.cap,.stage,.say p,.lim,.alt>p,table,tr,.how,.key,.wall,.f,.two a,dt,dd,.refs li',s).filter(e=>!e.matches(wide?'.f,.stage':'.wall')&&!(e.matches('table')&&!whole(e)||e.matches('tr')&&whole(e))).map(e=>({...box(e),e})).filter(b=>b.h).sort((a,b)=>a.top-b.top);if(!q.length)continue;
+  q.forEach(b=>{b.to=b.top-GAP;if(b.e.matches('.lim'))b.bottom=box(b.e.nextElementSibling).bottom});q[0].first=true;q[0].to=s.matches('.sub,.cont')?q[0].top-TOP:s.matches('.paper')?0:box(s).top-HEAD;out.push(...q)}return out};
+const after=(y,all)=>{const page=innerHeight-BAR,max=document.documentElement.scrollHeight-innerHeight,ok=n=>Math.min(n,max)>y+2?Math.min(n,max):null;for(const b of all){if(b.first&&b.to>y+24)return ok(b.to);if(b.bottom>y+page-6)return ok(b.to>y+24?b.to:y+page-GAP-40)}return null};
+const stops=()=>{const all=blocks(),s=[0];for(let n;s.length<400&&(n=after(s[s.length-1],all))!==null;)s.push(n);return s};
+// beside a long topic the picture stays whole on the last page too
+const fit=(S=$$('.sub'))=>{S.forEach(s=>$('.tx',s).style.paddingBottom='');if(innerWidth<=900)return;const all=blocks();S.map(s=>{const x=$('.tx',s),q=all.filter(b=>x.contains(b.e));let y=q[0].to;for(let n,i=0;i<9&&(n=after(y,q))!==null;i++)y=n;return[x,y+TOP+$('.stage',s).offsetHeight-x.getBoundingClientRect().bottom-scrollY]}).forEach(([x,d])=>{if(d>0)x.style.paddingBottom=d+'px'})};
+const VIEWS=['home',...CH,'glossary','references'],turn=d=>{const y=goal??scrollY,n=d>0?after(y,blocks()):stops().filter(s=>s<y-24).pop()??null;
+ if(n===null){const v=VIEWS[VIEWS.indexOf(view)+d];if(v){tail=d<0;goal=null;location.hash=v==='home'?'contents':v.id||v}else scrollTo({top:d>0?1e7:0,behavior:moving?'smooth':'instant'});return}
+ goal=n;clearTimeout(rest);rest=setTimeout(()=>goal=null,1000);scrollTo({top:n,behavior:moving?'smooth':'instant'})};
+let hand=false;for(const k of['wheel','touchstart','pointerdown','keydown'])addEventListener(k,e=>{hand=true;if(!e.key)goal=null},{passive:true});
+addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(!d||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||e.target.closest?.('input'))return;e.preventDefault();if(!e.repeat)turn(d)});
+$('#back').onclick=()=>turn(-1);$('#fwd').onclick=()=>turn(1);
+const where=y=>{const i=cur?cur.subs.findLastIndex(s=>document.getElementById(s.id)?.getBoundingClientRect().top<innerHeight*.5):-1,x=!cur?'':i<0?cur.t[L]:`${i+1}/${cur.subs.length} ${cur.subs[i].t[L]}`;if($('#at').textContent!==x)$('#at').textContent=x;$('#back').disabled=view==='home'&&y<24;$('#fwd').disabled=view==='references'&&y+innerHeight>document.documentElement.scrollHeight-4};
 
 const viewOf=h=>h==='glossary'||h==='references'?h:h.startsWith('ref-')?'references':CH.find(c=>c.id===h||c.subs.some(s=>s.id===h))||'home';
 let view=null;
 const mount=()=>{seen.disconnect();enter.disconnect();FX.lang=L;const v=view;cur=typeof v==='object'?v:null;if(cur)hue=GENRE[cur.id];root.dataset.c=cur?hue:'book';main.innerHTML=v==='glossary'?gl():v==='references'?refs():cur?chap(cur):home();
  stages=$$('canvas[data-fig],canvas[data-map]').map(cv=>({cv,x:cv.getContext('2d'),f:cv.dataset.fig?FIG[cv.dataset.fig]:MAP[cv.dataset.map],s:0,on:false,m:!!cv.dataset.map}));stages.forEach(s=>seen.observe(s.cv));$$('.sub').forEach(s=>enter.observe(s));
- const pr=$('#prog');pr.hidden=!cur;pr.innerHTML=cur?cur.subs.map(s=>`<a href="#${s.id}" aria-label="${esc(s.t[L])}" title="${esc(s.t[L])}"><b></b></a>`).join(''):'';pr.setAttribute('aria-label',t('map'));cover();wallSize();lines();film();document.title=cur?cur.t[L]:t('title')};
-const land=h=>{const e=h&&document.getElementById(h);if(e&&h!==cur?.id)e.scrollIntoView({behavior:'instant'});else scrollTo({top:0,behavior:'instant'});onScroll()};
+ const pr=$('#prog');pr.hidden=!cur;pr.innerHTML=cur?cur.subs.map(s=>`<a href="#${s.id}" aria-label="${esc(s.t[L])}" title="${esc(s.t[L])}"><b></b></a>`).join(''):'';pr.setAttribute('aria-label',t('map'));cover();wallSize();lines();fit();film();document.title=cur?cur.t[L]:t('title')};
+const land=h=>{const e=h&&document.getElementById(h);if(tail){tail=false;scrollTo({top:stops().pop(),behavior:'instant'})}else if(e&&h!==cur?.id)e.scrollIntoView({behavior:'instant'});else scrollTo({top:0,behavior:'instant'});onScroll()};
 const film=()=>{const v=$('.hero video');if(v)moving?v.play().catch(()=>{}):v.pause()};
 let busy=0;
 const route=async()=>{const h=location.hash.slice(1),v=viewOf(h),w=$('#wipe');if(v===view){const e=h&&document.getElementById(h);if(e)e.scrollIntoView({behavior:moving?'smooth':'instant'});else scrollTo({top:0,behavior:moving?'smooth':'instant'});return}
@@ -66,7 +83,7 @@ const route=async()=>{const h=location.hash.slice(1),v=viewOf(h),w=$('#wipe');if
 addEventListener('hashchange',route);
 
 /* language and motion */
-const words=()=>{root.lang=L;$('#lth').setAttribute('aria-pressed',L==='th');$('#len').setAttribute('aria-pressed',L==='en');$('#home').textContent=t('home');$('#disc').textContent=t('disc');root.classList.toggle('still',!moving);$('#mo').setAttribute('aria-pressed',!moving);$('#mo span').textContent=t(moving?'pause':'play');};
+const words=()=>{root.lang=L;$('#lth').setAttribute('aria-pressed',L==='th');$('#len').setAttribute('aria-pressed',L==='en');$('#home').textContent=t('home');$('#disc').textContent=t('disc');root.classList.toggle('still',!moving);$('#mo').setAttribute('aria-pressed',!moving);$('#mo span').textContent=t(moving?'pause':'play');$('#back span').textContent=t('back');$('#fwd span').textContent=t('fwd');};
 const keep=change=>{const v=$$('.sub').find(s=>s.getBoundingClientRect().bottom>120),top=v?.getBoundingClientRect().top,y=scrollY,deep=v&&top<innerHeight;change();words();mount();if(cov)cov.age=9;$$('.rise').forEach(e=>e.classList.remove('rise'));if(deep){scrollTo({top:document.getElementById(v.id).getBoundingClientRect().top+scrollY-top,behavior:'instant'})}else scrollTo({top:y,behavior:'instant'});onScroll()};
 const swap=l=>{if(l!==L)keep(()=>{L=l;save('book-lang',l)})};
 $('#lth').onclick=()=>swap('th');$('#len').onclick=()=>swap('en');
@@ -79,10 +96,10 @@ main.addEventListener('pointerover',e=>{const f=e.target.closest('.f');if(f&&e.p
 main.addEventListener('focusin',e=>{const f=e.target.closest('.f');if(f&&innerWidth>900)open(f)});
 main.addEventListener('click',e=>{const b=e.target.closest('button,[data-a]');if(!b)return;const f=b.closest('.f');if(f){open(innerWidth<=900&&f.classList.contains('on')?null:f);return}
  if(b.dataset.a){const on=b.classList.toggle('on');b.textContent=on?b.dataset.b:b.dataset.a;b.lang=on?'en':'th';b.setAttribute('aria-pressed',on)}
- if(b.dataset.alt){const s=CH.flatMap(c=>c.subs).find(s=>s.id===b.dataset.alt),d=$('.alt',b.closest('.sub')),op=d.hidden,o=other();d.hidden=!op;b.setAttribute('aria-expanded',op);b.textContent=t(op?'hide':'alt');if(op){d.lang=o;d.innerHTML=`${para(s[o])}<p><b>${UI.lim[o]}</b> ${rich(s.lim[o])}</p>`}}});
+ if(b.dataset.alt){const s=CH.flatMap(c=>c.subs).find(s=>s.id===b.dataset.alt),d=$('.alt',b.closest('.sub')),op=d.hidden,o=other();d.hidden=!op;b.setAttribute('aria-expanded',op);b.textContent=t(op?'hide':'alt');if(op){d.lang=o;d.innerHTML=`${para(s[o])}<p><b>${UI.lim[o]}</b> ${rich(s.lim[o])}</p>`}fit([b.closest('.sub')])}});
 main.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.dataset.a){e.preventDefault();e.target.click()}});
 main.addEventListener('input',e=>{if(e.target.id!=='find')return;const q=e.target.value.trim().toLowerCase();$$('dt').forEach(d=>{const x=d.nextElementSibling,ok=(d.textContent+x.textContent).toLowerCase().includes(q);d.style.display=x.style.display=ok?'':'none'})});
-let rs=0;addEventListener('resize',()=>{clearTimeout(rs);rs=setTimeout(()=>{lines();wallSize();redraw();if(cov&&!moving)cover()},80)});
-Promise.all([document.fonts.load('600 14px "IBM Plex Sans Thai Looped"','กa'),document.fonts.load('700 20px Fahkwang','กa')]).catch(()=>{}).then(()=>{redraw();lines();wallSize()});
+let rs=0;addEventListener('resize',()=>{clearTimeout(rs);rs=setTimeout(()=>{lines();wallSize();fit();redraw();if(cov&&!moving)cover()},80)});
+Promise.all([document.fonts.load('600 14px "IBM Plex Sans Thai Looped"','กa'),document.fonts.load('700 20px Fahkwang','กa')]).catch(()=>{}).then(()=>{redraw();lines();wallSize();fit();if(!hand)land(location.hash.slice(1))});
 words();route();requestAnimationFrame(tick);
 }
